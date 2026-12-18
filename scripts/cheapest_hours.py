@@ -98,7 +98,8 @@ def render(r):
              "Energy price only: grid fees, taxes and supplier margin depend on the contract and are not included.", "",
              "| Run it | Average price, EUR/MWh | Cost per year, 1 MW | Saved against the night habit |", "|---|---:|---:|---:|"]
     for key, name in NAMES.items():
-        lines.append(f"| {name} | {y['price'][key]:.2f} | EUR {y['cost'][key]:,} | {'' if key == 'night' else f"EUR {y['saved'][key]:,}"} |")
+        saved = "" if key == "night" else f"EUR {y['saved'][key]:,}"
+        lines.append(f"| {name} | {y['price'][key]:.2f} | EUR {y['cost'][key]:,} | {saved} |")
     lines += ["", f"The simple rule gets {y['rule_share']:.0%} of the full saving. "
               f"On weekdays only, the cheapest hours cost EUR {w['price']['cheapest']:.2f} against EUR {w['price']['night']:.2f} at night ({w['cut']:.0%} less).", "",
               f"The cheapest block started between 09:00 and 14:00 on {r['midday_share']:.0%} of days. "
