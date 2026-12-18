@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" aria-label="Average German day-ahead price by hour, 2019 and the last twelve months">
+<rect width="760" height="370" rx="12" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" font-weight="600" fill="#111">Midday is now the cheap time, not the night</text>
+<text x="24" y="59" font-size="15" fill="#666">Average German day-ahead price by hour, EUR per MWh</text>
+<line x1="60" x2="640" y1="330.0" y2="330.0" stroke="#e6e6ea"/>
+<text x="50" y="335.0" font-size="13" text-anchor="end" fill="#666">0</text>
+<line x1="60" x2="640" y1="270.0" y2="270.0" stroke="#e6e6ea"/>
+<text x="50" y="275.0" font-size="13" text-anchor="end" fill="#666">50</text>
+<line x1="60" x2="640" y1="210.0" y2="210.0" stroke="#e6e6ea"/>
+<text x="50" y="215.0" font-size="13" text-anchor="end" fill="#666">100</text>
+<line x1="60" x2="640" y1="150.0" y2="150.0" stroke="#e6e6ea"/>
+<text x="50" y="155.0" font-size="13" text-anchor="end" fill="#666">150</text>
+<line x1="60" x2="640" y1="90.0" y2="90.0" stroke="#e6e6ea"/>
+<text x="50" y="95.0" font-size="13" text-anchor="end" fill="#666">200</text>
+<text x="60.0" y="352" font-size="13" text-anchor="middle" fill="#666">00:00</text>
+<text x="211.3" y="352" font-size="13" text-anchor="middle" fill="#666">06:00</text>
+<text x="362.6" y="352" font-size="13" text-anchor="middle" fill="#666">12:00</text>
+<text x="513.9" y="352" font-size="13" text-anchor="middle" fill="#666">18:00</text>
+<text x="640.0" y="352" font-size="13" text-anchor="middle" fill="#666">23:00</text>
+<polyline points="60.0,291.8 85.2,294.2 110.4,296.0 135.7,296.8 160.9,296.3 186.1,293.6 211.3,285.6 236.5,277.9 261.7,275.5 287.0,278.3 312.2,281.5 337.4,283.2 362.6,285.8 387.8,288.1 413.0,288.8 438.3,287.5 463.5,284.9 488.7,278.5 513.9,274.1 539.1,271.4 564.3,274.7 589.6,279.8 614.8,282.4 640.0,288.4" fill="none" stroke="#a5a5ad" stroke-width="2" stroke-linejoin="round"/>
+<text x="648.0" y="293.4" font-size="14" font-weight="600" fill="#666">2019</text>
+<polyline points="60.0,171.1 85.2,178.1 110.4,183.2 135.7,185.5 160.9,184.7 186.1,178.0 211.3,157.6 236.5,142.4 261.7,148.0 287.0,174.4 312.2,201.7 337.4,223.6 362.6,238.8 387.8,246.0 413.0,238.7 438.3,218.3 463.5,190.6 488.7,155.2 513.9,126.4 539.1,106.4 564.3,109.9 589.6,129.0 614.8,145.1 640.0,164.2" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+<text x="648.0" y="169.2" font-size="14" font-weight="600" fill="#111">Last 12 months</text>
+</svg>

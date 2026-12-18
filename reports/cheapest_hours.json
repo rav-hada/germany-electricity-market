@@ -1,0 +1,380 @@
+{
+ "window": [
+  "2025-12-18",
+  "2026-12-17"
+ ],
+ "length": 4,
+ "last_year": {
+  "days": 365,
+  "price": {
+   "night": 125.52,
+   "morning": 119.27,
+   "rule": 77.72,
+   "cheapest": 63.71
+  },
+  "cost": {
+   "night": 183252,
+   "morning": 174138,
+   "rule": 113477,
+   "cheapest": 93023
+  },
+  "saved": {
+   "night": 0,
+   "morning": 9114,
+   "rule": 69776,
+   "cheapest": 90229
+  },
+  "cut": 0.4924,
+  "rule_share": 0.7733
+ },
+ "weekdays": {
+  "days": 261,
+  "price": {
+   "night": 127.05,
+   "morning": 136.5,
+   "rule": 90.74,
+   "cheapest": 73.42
+  },
+  "cost": {
+   "night": 185500,
+   "morning": 199294,
+   "rule": 132485,
+   "cheapest": 107198
+  },
+  "saved": {
+   "night": 0,
+   "morning": -13794,
+   "rule": 53015,
+   "cheapest": 78302
+  },
+  "cut": 0.4221,
+  "rule_share": 0.6771
+ },
+ "by_length": {
+  "2": {
+   "days": 365,
+   "price": {
+    "night": 129.5,
+    "morning": 140.72,
+    "rule": 73.07,
+    "cheapest": 58.26
+   },
+   "cost": {
+    "night": 94533,
+    "morning": 102727,
+    "rule": 53340,
+    "cheapest": 42527
+   },
+   "saved": {
+    "night": 0,
+    "morning": -8194,
+    "rule": 41192,
+    "cheapest": 52006
+   },
+   "cut": 0.5501,
+   "rule_share": 0.7921
+  },
+  "4": {
+   "days": 365,
+   "price": {
+    "night": 125.52,
+    "morning": 119.27,
+    "rule": 77.72,
+    "cheapest": 63.71
+   },
+   "cost": {
+    "night": 183252,
+    "morning": 174138,
+    "rule": 113477,
+    "cheapest": 93023
+   },
+   "saved": {
+    "night": 0,
+    "morning": 9114,
+    "rule": 69776,
+    "cheapest": 90229
+   },
+   "cut": 0.4924,
+   "rule_share": 0.7733
+  },
+  "6": {
+   "days": 365,
+   "price": {
+    "night": 124.98,
+    "morning": 103.86,
+    "rule": 85.15,
+    "cheapest": 70.99
+   },
+   "cost": {
+    "night": 273697,
+    "morning": 227443,
+    "rule": 186485,
+    "cheapest": 155472
+   },
+   "saved": {
+    "night": 0,
+    "morning": 46255,
+    "rule": 87213,
+    "cheapest": 118225
+   },
+   "cut": 0.432,
+   "rule_share": 0.7377
+  },
+  "8": {
+   "days": 365,
+   "price": {
+    "night": 131.23,
+    "morning": 99.05,
+    "rule": 94.6,
+    "cheapest": 81.89
+   },
+   "cost": {
+    "night": 383191,
+    "morning": 289211,
+    "rule": 276246,
+    "cheapest": 239105
+   },
+   "saved": {
+    "night": 0,
+    "morning": 93979,
+    "rule": 106944,
+    "cheapest": 144086
+   },
+   "cut": 0.376,
+   "rule_share": 0.7422
+  }
+ },
+ "years": {
+  "2020": {
+   "days": 366,
+   "price": {
+    "night": 23.41,
+    "morning": 33.99,
+    "rule": 22.34,
+    "cheapest": 17.78
+   },
+   "cost": {
+    "night": 34182,
+    "morning": 49631,
+    "rule": 32623,
+    "cheapest": 25965
+   },
+   "saved": {
+    "night": 0,
+    "morning": -15449,
+    "rule": 1559,
+    "cheapest": 8217
+   },
+   "cut": 0.2404,
+   "rule_share": 0.1897
+  },
+  "2021": {
+   "days": 365,
+   "price": {
+    "night": 75.73,
+    "morning": 109.0,
+    "rule": 73.43,
+    "cheapest": 64.61
+   },
+   "cost": {
+    "night": 110563,
+    "morning": 159134,
+    "rule": 107201,
+    "cheapest": 94324
+   },
+   "saved": {
+    "night": 0,
+    "morning": -48570,
+    "rule": 3362,
+    "cheapest": 16239
+   },
+   "cut": 0.1469,
+   "rule_share": 0.207
+  },
+  "2022": {
+   "days": 365,
+   "price": {
+    "night": 201.07,
+    "morning": 247.85,
+    "rule": 194.8,
+    "cheapest": 161.25
+   },
+   "cost": {
+    "night": 293556,
+    "morning": 361863,
+    "rule": 284408,
+    "cheapest": 235418
+   },
+   "saved": {
+    "night": 0,
+    "morning": -68308,
+    "rule": 9148,
+    "cheapest": 58138
+   },
+   "cut": 0.198,
+   "rule_share": 0.1574
+  },
+  "2023": {
+   "days": 365,
+   "price": {
+    "night": 81.49,
+    "morning": 98.7,
+    "rule": 78.75,
+    "cheapest": 57.25
+   },
+   "cost": {
+    "night": 118982,
+    "morning": 144108,
+    "rule": 114969,
+    "cheapest": 83587
+   },
+   "saved": {
+    "night": 0,
+    "morning": -25125,
+    "rule": 4013,
+    "cheapest": 35395
+   },
+   "cut": 0.2975,
+   "rule_share": 0.1134
+  },
+  "2024": {
+   "days": 366,
+   "price": {
+    "night": 68.24,
+    "morning": 75.98,
+    "rule": 51.6,
+    "cheapest": 38.06
+   },
+   "cost": {
+    "night": 99625,
+    "morning": 110938,
+    "rule": 75336,
+    "cheapest": 55565
+   },
+   "saved": {
+    "night": 0,
+    "morning": -11312,
+    "rule": 24289,
+    "cheapest": 44060
+   },
+   "cut": 0.4423,
+   "rule_share": 0.5513
+  },
+  "2025": {
+   "days": 365,
+   "price": {
+    "night": 83.18,
+    "morning": 83.06,
+    "rule": 51.41,
+    "cheapest": 40.69
+   },
+   "cost": {
+    "night": 121437,
+    "morning": 121262,
+    "rule": 75056,
+    "cheapest": 59403
+   },
+   "saved": {
+    "night": 0,
+    "morning": 175,
+    "rule": 46381,
+    "cheapest": 62035
+   },
+   "cut": 0.5108,
+   "rule_share": 0.7477
+  },
+  "2026": {
+   "days": 351,
+   "price": {
+    "night": 127.69,
+    "morning": 120.46,
+    "rule": 77.47,
+    "cheapest": 63.63
+   },
+   "cost": {
+    "night": 186429,
+    "morning": 175870,
+    "rule": 113100,
+    "cheapest": 92905
+   },
+   "saved": {
+    "night": 0,
+    "morning": 10558,
+    "rule": 73328,
+    "cheapest": 93524
+   },
+   "cut": 0.5017,
+   "rule_share": 0.7841
+  }
+ },
+ "rule_start": {
+  "2020": 1,
+  "2021": 1,
+  "2022": 1,
+  "2023": 1,
+  "2024": 12,
+  "2025": 11,
+  "2026": 11
+ },
+ "habit": {
+  "night_2019": 29.44,
+  "midday_2019": 36.25
+ },
+ "negative_hours": 462,
+ "top_price": 936.87,
+ "midday_share": 0.6959,
+ "profile": {
+  "2019": [
+   31.8,
+   29.8,
+   28.3,
+   27.7,
+   28.1,
+   30.3,
+   37.0,
+   43.4,
+   45.4,
+   43.1,
+   40.4,
+   39.0,
+   36.8,
+   34.9,
+   34.3,
+   35.4,
+   37.6,
+   42.9,
+   46.6,
+   48.8,
+   46.1,
+   41.8,
+   39.7,
+   34.7
+  ],
+  "last": [
+   132.4,
+   126.6,
+   122.3,
+   120.4,
+   121.1,
+   126.7,
+   143.7,
+   156.3,
+   151.7,
+   129.7,
+   106.9,
+   88.7,
+   76.0,
+   70.0,
+   76.1,
+   93.1,
+   116.2,
+   145.7,
+   169.7,
+   186.3,
+   183.4,
+   167.5,
+   154.1,
+   138.2
+  ]
+ }
+}
