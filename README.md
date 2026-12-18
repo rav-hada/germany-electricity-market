@@ -52,7 +52,7 @@ germany-electricity-market/
 
 ## 📥 Getting Started
 1.  Clone the repo:
-    `git clone https://github.com/your-username/germany-electricity-market.git`
+    `git clone https://github.com/rav-hada/germany-electricity-market.git`
 2.  Install dependencies:
     `pip install -r requirements.txt`
 3.  Run the notebooks in order (01 -> 02 -> 03).

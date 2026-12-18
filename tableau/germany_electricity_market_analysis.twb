@@ -27,7 +27,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='energy_data_tableau' name='textscan.1tvlv221iy61ck16x7flg10kpqbr'>
-            <connection class='textscan' directory='/Users/gauravhada/Downloads/projects/germany_energy_project/data/processed' filename='energy_data_tableau.csv' password='' server='' workgroup-auth-mode='as-is' />
+            <connection class='textscan' directory='../data/processed' filename='energy_data_tableau.csv' password='' server='' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.1tvlv221iy61ck16x7flg10kpqbr' name='energy_data_tableau.csv' table='[energy_data_tableau#csv]' type='table'>
