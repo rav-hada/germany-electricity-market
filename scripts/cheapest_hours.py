@@ -1,6 +1,6 @@
 """What does it cost to run flexible equipment at night, at midday, or in tomorrow's cheapest hours?
 
-A job needs LENGTH hours in a row, once a day. Tomorrow's prices are published around midday today,
+A job needs LENGTH hours in a row, once a day. Tomorrow's prices are published around 13:00 today,
 so the cheapest block is known before it starts. The midday rule never looks ahead either: its start
 hour is the one that was cheapest on average over the previous calendar year.
 

@@ -30,7 +30,7 @@ What an operations manager can take from this:
 
 ## Why it is not hindsight
 
-- Prices for the next day are published around midday, before any of its hours begin. The daily choice only uses that list.
+- Prices for the next day are published around 13:00, before any of its hours begin. The daily choice only uses that list.
 - The timer rule takes its start hour from the **previous** calendar year. A test fails if it looks at the current one.
 - Every job runs in one piece, so no machine has to stop and start to follow the price.
 

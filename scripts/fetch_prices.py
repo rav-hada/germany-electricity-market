@@ -12,8 +12,8 @@ OUT = "data/day_ahead_prices.csv"
 
 
 def check(df):
-    """Refuse gaps and anything outside the auction's limits (-500 to 5,000 EUR/MWh)."""
-    if not df.price_eur_mwh.between(-500, 5000).all():
+    """Refuse gaps and anything outside the auction's limits (-500 to 4,000 EUR/MWh)."""
+    if not df.price_eur_mwh.between(-500, 4000).all():
         raise ValueError("Not a day-ahead price series")
     if not (df.hour_utc.diff().dropna() == pd.Timedelta(hours=1)).all():
         raise ValueError("Hours are missing or repeated")
