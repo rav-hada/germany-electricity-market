@@ -43,8 +43,8 @@ The energy price on the day-ahead market. Grid fees, taxes and supplier margin d
 Python 3.11 or newer. The prices are in the repo, so this takes a few seconds:
 
 ```bash
-git clone https://github.com/rav-hada/germany-electricity-market.git
-cd germany-electricity-market
+git clone https://github.com/rav-hada/cheapest-hours.git
+cd cheapest-hours
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
